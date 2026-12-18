@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/json-ld";
 import { Projects } from "@/components/projects";
 import { Services } from "@/components/services";
 import { SiteHeader } from "@/components/site-header";
+import { Skills } from "@/components/skills";
 import { TechMarquee } from "@/components/tech-marquee";
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
         <Services />
         <Experience />
         <Projects />
+        <Skills />
       </main>
       <ClientEffects />
     </>
