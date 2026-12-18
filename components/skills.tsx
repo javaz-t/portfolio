@@ -14,8 +14,7 @@ export function Skills() {
           title="The toolkit behind the work"
           intro={
             <>
-              Highlighted tools are the ones I reach for every day.{" "}
-              <span className="text-fg">Flutter and Dart</span> are home; the rest is what it takes to ship.
+              Highlighted tools are daily drivers. <span className="text-fg">Flutter and Dart</span> are home.
             </>
           }
         />

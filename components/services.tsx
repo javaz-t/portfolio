@@ -12,7 +12,7 @@ export function Services() {
           index="02"
           eyebrow="What I do"
           title="Where I add the most value"
-          intro="The problems I’ve solved in production — and would love to solve for your team."
+          intro="Problems I’ve already solved in production."
         />
 
         <ul className="grid gap-5 sm:grid-cols-2">

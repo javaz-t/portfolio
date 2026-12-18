@@ -35,7 +35,7 @@ export function Education() {
             </div>
             <h3 className="mt-6 font-display text-xl font-bold tracking-tight">Community & languages</h3>
             <p className="mt-2 text-muted">
-              National Service Scheme (NSS) volunteer during college.
+              National Service Scheme (NSS) volunteer in college.
               <span className="mt-1 block text-sm text-faint">English (professional) · Malayalam (native)</span>
             </p>
           </article>
