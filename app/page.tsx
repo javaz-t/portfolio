@@ -7,6 +7,7 @@ import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
 import { Projects } from "@/components/projects";
 import { Services } from "@/components/services";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { Skills } from "@/components/skills";
 import { TechMarquee } from "@/components/tech-marquee";
@@ -28,6 +29,7 @@ export default function Home() {
         <Education />
         <Contact />
       </main>
+      <SiteFooter />
       <ClientEffects />
     </>
   );
