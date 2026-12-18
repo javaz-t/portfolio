@@ -1,3 +1,4 @@
+import { About } from "@/components/about";
 import { ClientEffects } from "@/components/client-effects";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
@@ -13,6 +14,7 @@ export default function Home() {
       <main id="main" tabIndex={-1} className="outline-none">
         <Hero />
         <TechMarquee />
+        <About />
       </main>
       <ClientEffects />
     </>
