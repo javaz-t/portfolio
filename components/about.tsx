@@ -6,7 +6,7 @@ import { revealDelay } from "@/lib/utils";
 
 export function About() {
   return (
-    <section id="about" aria-labelledby="about-title" className="py-24 md:py-32">
+    <section id="about" aria-labelledby="about-title" className="pt-24 md:pt-32">
       <div className="shell">
         <SectionHeading
           id="about-title"

@@ -5,7 +5,7 @@ import { revealDelay } from "@/lib/utils";
 
 export function Services() {
   return (
-    <section aria-labelledby="services-title" className="pb-24 md:pb-32">
+    <section aria-labelledby="services-title" className="pt-24 md:pt-36">
       <div className="shell">
         <SectionHeading
           id="services-title"

@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 
 export function Experience() {
   return (
-    <section id="experience" aria-labelledby="experience-title" className="py-24 md:py-32">
+    <section id="experience" aria-labelledby="experience-title" className="pt-24 md:pt-36">
       <div className="shell">
         <SectionHeading id="experience-title" index="03" eyebrow="Experience" title="Where I’ve shipped" />
 
