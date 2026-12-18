@@ -1,5 +1,6 @@
 import { About } from "@/components/about";
 import { ClientEffects } from "@/components/client-effects";
+import { Education } from "@/components/education";
 import { Experience } from "@/components/experience";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
@@ -23,6 +24,7 @@ export default function Home() {
         <Experience />
         <Projects />
         <Skills />
+        <Education />
       </main>
       <ClientEffects />
     </>
