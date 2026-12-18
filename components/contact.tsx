@@ -35,8 +35,8 @@ export function Contact() {
           </h2>
 
           <p className="mx-auto mt-6 max-w-[54ch] text-lg leading-relaxed text-muted">
-            I’m open to full-time, contract and freelance roles — remote, hybrid or on-site, and happy to relocate.
-            Email is the fastest way to reach me.
+            Open to full-time, contract or freelance roles: remote, hybrid, on-site or relocation. Email gets the
+            fastest reply.
           </p>
 
           <a

@@ -59,9 +59,8 @@ export function Hero() {
             className="mt-7 max-w-[54ch] animate-lift text-lg leading-relaxed text-muted md:text-xl"
             style={animationDelay(200)}
           >
-            2.5+ years shipping production apps for Android, iOS and Flutter Web — from an enterprise construction
-            ERP used by <span className="text-fg">2,000+ employees</span> to a villa booking app with{" "}
-            <span className="text-fg">10K+ downloads</span>.
+            Production apps for Android, iOS and the web — <span className="text-fg">offline-first, fast</span>, and
+            used every day by thousands.
           </p>
 
           <div className="mt-9 flex animate-rise flex-wrap items-center gap-3" style={animationDelay(280)}>

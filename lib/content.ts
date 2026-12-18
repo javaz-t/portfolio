@@ -14,9 +14,9 @@ export const navLinks = [
 
 export const stats = [
   { value: "2.5+", label: "years shipping production apps" },
-  { value: "2,000+", label: "employees on the InfraPulse ERP" },
-  { value: "10K+", label: "Play Store downloads · 4.5★ rating" },
-  { value: "₹10L+", label: "monthly payments via Razorpay" },
+  { value: "2,000+", label: "employees use InfraPulse" },
+  { value: "10K+", label: "Play Store downloads · 4.5★" },
+  { value: "₹10L+", label: "a month through Razorpay" },
 ] as const;
 
 export const techStrip = [
@@ -50,6 +50,19 @@ export const quickFacts = [
   { label: "Languages", value: "English · Malayalam" },
 ] as const;
 
+export const timeline = [
+  {
+    when: "Now",
+    where: "TAKSH CONSULTING",
+    what: "Sole frontend owner of **InfraPulse**, a construction ERP used by **2,000+ employees**.",
+  },
+  {
+    when: "Before",
+    where: "Spacez",
+    what: "Took a villa booking app to **10K+ downloads** and **₹10L+ a month** in payments, then built **Savingz Drops**.",
+  },
+] as const;
+
 export type Service = {
   icon: IconName;
   title: string;
@@ -61,25 +74,25 @@ export const services: Service[] = [
   {
     icon: "device",
     title: "Cross-platform Flutter apps",
-    body: "Android, iOS and Flutter Web from one codebase, built on Clean Architecture with Provider, BLoC or GetX so features stay testable as the app grows.",
+    body: "Android, iOS and Web from one codebase, on Clean Architecture with Provider, BLoC or GetX.",
     proof: "InfraPulse · Spacez",
   },
   {
     icon: "sync",
     title: "Offline-first & sync",
-    body: "Local persistence with sqflite and Hive, and sync flows that let field teams keep working on construction sites with poor connectivity.",
+    body: "sqflite and Hive storage with sync, so field teams keep working on weak networks.",
     proof: "5 offline-synced modules",
   },
   {
     icon: "cpu",
     title: "On-device ML & hardware",
-    body: "Face recognition with ML Kit and TensorFlow Lite, camera capture, GPS-verified check-ins, Google Maps tracking, and PDF reports with printing.",
+    body: "ML Kit + TFLite face recognition, camera, GPS check-ins, Maps tracking and PDF reports.",
     proof: "Biometric attendance",
   },
   {
     icon: "dashboard",
     title: "Payments, Firebase & admin portals",
-    body: "Razorpay checkout, Firebase Auth, Firestore, Cloud Functions and FCM, plus Flutter Web dashboards with role-based access control.",
+    body: "Razorpay, Firebase Auth, Firestore, Functions and FCM, plus Flutter Web dashboards with RBAC.",
     proof: "₹10L+ processed monthly",
   },
 ];
@@ -103,13 +116,13 @@ export const experience: Experience[] = [
     period: "Nov 2025 — Present",
     location: "Bengaluru, India",
     current: true,
-    project: "InfraPulse — Enterprise Construction ERP (Android & Flutter Web)",
+    project: "InfraPulse — enterprise construction ERP · Android & Flutter Web",
     points: [
-      "**Sole frontend owner** of a large-scale cross-platform construction ERP serving **2,000+ employees** across field workforce, vehicle, inventory and vendor workflows.",
-      "Built **biometric face recognition and GPS-verified attendance** — check-in/out, transfer attendance, leave and salary advance — with ML Kit face detection, TensorFlow Lite, camera and geolocator.",
-      "Engineered **offline-first persistence and sync across five modules** (attendance, materials, fuel, spares, master data) with sqflite, so site teams keep working on poor networks.",
-      "Delivered **Material, Fuel, Spares, Weighbridge and Attendance** modules end to end, plus the **Flutter Web portal** where managers approve workflows and manage master data with role-based access.",
-      "Implemented Dio networking, declarative routing with GoRouter, dependency injection with GetIt, Google Maps tracking, image compression and cropping, and automated PDF reports and printing.",
+      "**Sole frontend owner** of a construction ERP used by **2,000+ employees**: workforce, vehicle, inventory and vendor workflows.",
+      "**Face-recognition + GPS attendance** (check-in/out, transfers, leave, salary advances) with ML Kit, TFLite, camera and geolocator.",
+      "**Offline-first sync across 5 modules** (attendance, materials, fuel, spares, master data) with sqflite, so sites work on any network.",
+      "Shipped the **Material, Fuel, Spares, Weighbridge and Attendance** modules, plus a **Flutter Web portal** for approvals and master data with role-based access.",
+      "Dio, GoRouter, GetIt, Google Maps tracking, image compression and cropping, and automated PDF reports with printing.",
     ],
     stack: ["Flutter", "Clean Architecture", "Provider", "BLoC", "sqflite", "ML Kit", "TFLite", "GoRouter", "GetIt"],
   },
@@ -119,13 +132,13 @@ export const experience: Experience[] = [
     companyUrl: "https://spacez.co",
     period: "Jul 2024 — Jul 2025",
     location: "Bengaluru, India",
-    project: "Spacez (spacez.co) & Savingz Drops (drops.savingz.in)",
+    project: "Spacez app & Savingz Drops",
     points: [
-      "Owned end-to-end mobile and web delivery across Spacez and Savingz Drops, scaling Play Store releases to **10K+ downloads with a 4.5+ star rating**.",
-      "Integrated **Razorpay processing ₹10L+ a month**, built in-app food ordering and kitchen tracking, and **cut app load time by 40%** with lazy loading and leaner state management.",
-      "Designed and deployed a responsive **Flutter Web admin dashboard** for 40+ villa listings and 1,000+ customer records — real-time availability calendar, conflict resolution, RBAC and revenue analytics.",
-      "Architected **Firebase Cloud Functions**, Firestore indexes and security rules for concurrent bookings, and automated daily WhatsApp check-in messages through the **Wati API (Python)**.",
-      "Built **Savingz Drops** with React.js, Firebase and REST APIs — ROI calculators, CRM lead follow-ups and KYC uploads — and shipped 15+ production updates to spacez.co (React + Node.js).",
+      "Owned mobile and web delivery for Spacez and Savingz Drops; grew the app to **10K+ downloads, rated 4.5+**.",
+      "**Razorpay at ₹10L+ a month**, in-app food ordering and kitchen tracking, and **40% faster loads** via lazy loading and leaner state.",
+      "**Flutter Web admin** for 40+ villas and 1,000+ customers: live availability calendar, conflict resolution, RBAC and revenue analytics.",
+      "**Cloud Functions**, Firestore indexes and security rules for concurrent bookings; daily WhatsApp check-ins via the **Wati API (Python)**.",
+      "Built **Savingz Drops** (React, Firebase, REST): ROI calculators, CRM follow-ups and KYC uploads. Shipped 15+ updates to spacez.co (React + Node.js).",
     ],
     stack: ["Flutter", "GetX", "Firebase", "Cloud Functions", "Razorpay", "React.js", "Node.js"],
   },
@@ -137,10 +150,10 @@ export const experience: Experience[] = [
     location: "Bengaluru, India",
     project: "Spacez Villa Booking app",
     points: [
-      "Developed responsive **Flutter UI screens, custom calendar widgets** and reusable components for the villa booking app using GetX.",
-      "Integrated **Firebase Authentication** (email/phone, Google and Apple sign-in) and Cloud Firestore for real-time property browsing and booking flows.",
-      "Implemented **FCM push notifications** for booking updates and reminders, with offline-friendly local caching in Hive.",
-      "Worked closely with design and backend teams to keep the UI consistent and responsive across Android and iOS.",
+      "**Flutter UI screens, custom calendar widgets** and reusable components with GetX.",
+      "**Firebase Auth** (email, phone, Google, Apple) and Firestore for real-time browsing and booking.",
+      "**FCM push** for booking updates and reminders, with Hive caching for offline use.",
+      "Partnered with design and backend to keep the UI consistent across Android and iOS.",
     ],
     stack: ["Flutter", "GetX", "Firebase Auth", "Firestore", "FCM", "Hive"],
   },
@@ -169,7 +182,7 @@ export const projects: Project[] = [
     live: true,
     category: "Construction ERP · Android & Flutter Web",
     description:
-      "A cross-platform ERP for construction companies. Field teams mark attendance with on-device face recognition and GPS, log fuel, materials, spares and weighbridge data — even offline — while managers approve everything from a role-based web portal.",
+      "Field teams check in by face and GPS and log fuel, materials, spares and weighbridge data, online or off. Managers approve it all on the web.",
     highlights: [
       "On-device face recognition (ML Kit + TFLite)",
       "GPS-verified check-in and check-out",
@@ -178,7 +191,7 @@ export const projects: Project[] = [
     ],
     stack: ["Flutter", "Dart", "Clean Architecture", "Provider", "BLoC", "sqflite", "Dio", "GoRouter", "GetIt", "Google Maps"],
     links: [],
-    note: "Private enterprise app — not publicly listed",
+    note: "Private enterprise app",
   },
   {
     id: "spacez",
@@ -187,7 +200,7 @@ export const projects: Project[] = [
     live: true,
     category: "Booking app · Android & iOS",
     description:
-      "A complete villa booking ecosystem: an offline-first Flutter app with a custom multi-date calendar and dynamic pricing, Razorpay checkout handling ₹10L+ every month, push reminders, and real-time review moderation.",
+      "An offline-first villa booking app: multi-date calendar, dynamic pricing, Razorpay checkout, push reminders and live review moderation.",
     highlights: [
       "10K+ downloads, 4.5+ star rating",
       "Multi-date calendar with dynamic pricing",
@@ -204,12 +217,12 @@ export const projects: Project[] = [
     live: true,
     category: "Real-estate investment platform · Web",
     description:
-      "An investor-facing real-estate platform with interactive property showcases, financial projections and ROI calculators, CRM lead automation for follow-ups, and KYC document verification.",
+      "An investor platform for real-estate drops: explore properties, model returns and finish KYC online.",
     highlights: [
-      "Interactive ROI calculators",
-      "Financial projections per property",
+      "Interactive property showcases",
+      "ROI calculators and projections",
       "CRM lead capture and follow-ups",
-      "KYC document upload and verification",
+      "KYC upload and verification",
     ],
     stack: ["React.js", "Firebase", "REST APIs"],
     links: [{ label: "drops.savingz.in", href: "https://drops.savingz.in" }],
@@ -229,19 +242,19 @@ export const alsoShipped: SideProject[] = [
     icon: "dashboard",
     title: "Spacez Admin Dashboard",
     tag: "Flutter Web",
-    body: "Responsive admin for 40+ villa listings and 1,000+ customer records: real-time availability, booking conflict resolution, role-based access and revenue analytics charts.",
+    body: "40+ villas, 1,000+ customers: live availability, conflict resolution, RBAC and revenue charts.",
   },
   {
     icon: "chat",
     title: "Booking backend & WhatsApp automation",
     tag: "Cloud Functions · Python",
-    body: "Firestore indexes and security rules for concurrent bookings, plus automated daily WhatsApp check-in messages to guests through the Wati Business API.",
+    body: "Indexes and security rules for concurrent bookings; daily guest check-ins on WhatsApp via Wati.",
   },
   {
     icon: "globe",
     title: "spacez.co website",
     tag: "React · Node.js",
-    body: "15+ production updates shipped to the Spacez website, alongside an in-app food ordering and kitchen tracking module for guests.",
+    body: "15+ production updates, plus in-app food ordering and kitchen tracking for guests.",
     href: "https://spacez.co",
   },
 ];

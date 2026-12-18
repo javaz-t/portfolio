@@ -1,8 +1,9 @@
 import Image from "next/image";
 import portrait from "@/assets/portrait.jpg";
 import { Icon } from "@/components/icons";
+import { RichText } from "@/components/rich-text";
 import { SectionHeading } from "@/components/section-heading";
-import { quickFacts } from "@/lib/content";
+import { quickFacts, timeline } from "@/lib/content";
 import { contact } from "@/lib/site";
 import { revealDelay } from "@/lib/utils";
 
@@ -73,28 +74,27 @@ export function About() {
           <Portrait />
 
           <div>
-            <div data-reveal style={revealDelay(80)} className="space-y-6 text-[1.075rem] leading-relaxed text-muted">
-              <p className="font-display text-2xl leading-snug font-medium tracking-[-0.015em] text-fg md:text-[1.7rem]">
-                I’m a Flutter developer who likes owning the whole thing — architecture, state, offline storage, and
-                the release that gets it into people’s hands.
+            <div data-reveal style={revealDelay(80)}>
+              <p className="font-display text-2xl leading-snug font-medium tracking-[-0.015em] text-balance md:text-[1.7rem]">
+                I care most about what users never see but <span className="text-gradient">always feel</span>:
+                offline sync, fast loads and clean releases.
               </p>
-              <p>
-                Right now I’m the <strong className="font-semibold text-fg">sole frontend owner of InfraPulse</strong>{" "}
-                at TAKSH CONSULTING — an enterprise construction ERP used by{" "}
-                <strong className="font-semibold text-fg">2,000+ employees</strong>. Site teams mark attendance with
-                on-device face recognition and GPS, log fuel, materials and spares, and keep working when the network
-                drops, while managers approve it all from a Flutter Web portal.
-              </p>
-              <p>
-                Before that, at <strong className="font-semibold text-fg">Spacez</strong>, I took a villa booking app
-                to <strong className="font-semibold text-fg">10K+ Play Store downloads</strong>, wired up Razorpay for{" "}
-                <strong className="font-semibold text-fg">₹10L+ in monthly payments</strong>, cut load time by 40%,
-                and built the React-based Savingz Drops investment platform.
-              </p>
-              <p>
-                I work in Clean Architecture with Provider, BLoC or GetX, and I care most about the parts users never
-                see but always feel: offline sync, fast load times and clean releases.
-              </p>
+              <ul className="mt-8 grid gap-3">
+                {timeline.map((item) => (
+                  <li
+                    key={item.when}
+                    className="grid gap-1.5 rounded-2xl border border-line bg-white/[0.02] px-5 py-4 sm:grid-cols-[8.5rem_1fr] sm:gap-5"
+                  >
+                    <span className="flex gap-2 pt-1 font-mono text-xs sm:flex-col sm:gap-1">
+                      <span className="text-accent">{item.when}</span>
+                      <span className="text-faint">{item.where}</span>
+                    </span>
+                    <p className="leading-relaxed text-muted">
+                      <RichText text={item.what} />
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div data-reveal style={revealDelay(160)} className="card spotlight mt-10 p-6 md:p-7">

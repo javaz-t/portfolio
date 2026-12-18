@@ -64,7 +64,7 @@ export function Projects() {
           index="04"
           eyebrow="Selected work"
           title="Products in production, used every day"
-          intro="Three products I’ve built and shipped — an enterprise ERP, a consumer booking app and an investment platform."
+          intro="An enterprise ERP, a consumer booking app and an investment platform."
         />
 
         <div className="grid gap-24 md:gap-32">
