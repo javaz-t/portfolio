@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { loadOgFonts } from "@/lib/og-fonts";
 import { site } from "@/lib/site";
 
 export const alt = `${site.name} — Flutter Developer in Bengaluru`;
@@ -13,7 +14,8 @@ const highlights = [
 ];
 
 /** Social preview card, generated once at build time. */
-export default function OpengraphImage() {
+export default async function OpengraphImage() {
+  const fonts = await loadOgFonts();
   return new ImageResponse(
     (
       <div
@@ -28,6 +30,7 @@ export default function OpengraphImage() {
           backgroundImage:
             "radial-gradient(circle at 88% 8%, rgba(79,195,247,0.30), transparent 42%), radial-gradient(circle at 6% 100%, rgba(129,140,248,0.20), transparent 40%)",
           color: "#e8eef8",
+          fontFamily: "Inter",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
@@ -42,6 +45,7 @@ export default function OpengraphImage() {
                 alignItems: "center",
                 justifyContent: "center",
                 fontSize: 28,
+                fontFamily: "Bricolage",
                 fontWeight: 800,
                 color: "#04121f",
               }}
@@ -68,8 +72,10 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 92, fontWeight: 800, letterSpacing: -3, lineHeight: 1 }}>{site.name}</div>
-          <div style={{ fontSize: 42, marginTop: 22, color: "#4fc3f7", fontWeight: 700 }}>
+          <div style={{ fontSize: 96, fontFamily: "Bricolage", fontWeight: 800, letterSpacing: -3, lineHeight: 1 }}>
+            {site.name}
+          </div>
+          <div style={{ fontSize: 42, marginTop: 22, color: "#4fc3f7", fontWeight: 600 }}>
             Flutter Developer · Bengaluru, India
           </div>
           <div style={{ fontSize: 28, marginTop: 16, color: "#9aa8bf" }}>
@@ -91,13 +97,15 @@ export default function OpengraphImage() {
                 backgroundColor: "rgba(14,23,41,0.75)",
               }}
             >
-              <div style={{ fontSize: item.value.length > 8 ? 26 : 36, fontWeight: 800 }}>{item.value}</div>
+              <div style={{ fontSize: item.value.length > 8 ? 26 : 38, fontFamily: "Bricolage", fontWeight: 800 }}>
+                {item.value}
+              </div>
               <div style={{ fontSize: 19, color: "#9aa8bf", marginTop: 6 }}>{item.label}</div>
             </div>
           ))}
         </div>
       </div>
     ),
-    size,
+    { ...size, fonts },
   );
 }
