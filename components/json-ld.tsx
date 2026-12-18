@@ -1,3 +1,4 @@
+import portrait from "@/assets/portrait.jpg";
 import { contact, site } from "@/lib/site";
 import { skillGroups } from "@/lib/content";
 
@@ -36,6 +37,12 @@ export function JsonLd() {
         name: site.name,
         alternateName: site.shortName,
         jobTitle: site.role,
+        image: {
+          "@type": "ImageObject",
+          url: `${site.url}${portrait.src}`,
+          width: portrait.width,
+          height: portrait.height,
+        },
         description: site.description,
         url: site.url,
         email: `mailto:${contact.email}`,

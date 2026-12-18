@@ -1,3 +1,5 @@
+import Image from "next/image";
+import portraitSquare from "@/assets/portrait-square.jpg";
 import { Icon } from "@/components/icons";
 import { FloatCard } from "@/components/mockups/frames";
 import { InfraPulseCheckIn } from "@/components/mockups/infrapulse-checkin";
@@ -28,10 +30,21 @@ export function Hero() {
           </p>
 
           <p
-            className="mt-7 animate-lift font-display text-xl font-medium text-muted md:text-2xl"
+            className="mt-7 flex animate-lift items-center gap-3.5 font-display text-xl font-medium text-muted md:text-2xl"
             style={animationDelay(70)}
           >
-            Hi, I’m <span className="font-bold text-fg">Abdul Javaz T</span> — Flutter Developer in Bengaluru.
+            <Image
+              src={portraitSquare}
+              alt=""
+              width={52}
+              height={52}
+              loading="eager"
+              placeholder="blur"
+              className="size-12 shrink-0 rounded-full object-cover ring-2 ring-accent/50 ring-offset-2 ring-offset-ink-900 md:size-[52px]"
+            />
+            <span>
+              Hi, I’m <span className="font-bold text-fg">Abdul Javaz T</span> — Flutter Developer in Bengaluru.
+            </span>
           </p>
 
           <h1
