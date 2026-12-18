@@ -1,5 +1,5 @@
 import Image from "next/image";
-import portraitSquare from "@/assets/portrait-square.jpg";
+import portraitSquare from "@/assets/abdul-javaz-t.jpg";
 import { Icon } from "@/components/icons";
 import { FloatCard } from "@/components/mockups/frames";
 import { InfraPulseCheckIn } from "@/components/mockups/infrapulse-checkin";

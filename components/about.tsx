@@ -1,5 +1,5 @@
 import Image from "next/image";
-import portrait from "@/assets/portrait.jpg";
+import portrait from "@/assets/abdul-javaz-t-flutter-developer.jpg";
 import { Icon } from "@/components/icons";
 import { SectionHeading } from "@/components/section-heading";
 import { quickFacts } from "@/lib/content";

@@ -15,7 +15,7 @@ const [display, regular, semibold, portrait] = await Promise.all([
   load("og/bricolage-800.ttf"),
   load("og/inter-400.ttf"),
   load("og/inter-600.ttf"),
-  load("portrait-square.jpg"),
+  load("abdul-javaz-t.jpg"),
 ]);
 
 const fonts = [
