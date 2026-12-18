@@ -1,6 +1,9 @@
+import { About } from "@/components/about";
 import { ClientEffects } from "@/components/client-effects";
+import { Experience } from "@/components/experience";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
+import { Services } from "@/components/services";
 import { SiteHeader } from "@/components/site-header";
 import { TechMarquee } from "@/components/tech-marquee";
 
@@ -13,6 +16,9 @@ export default function Home() {
       <main id="main" tabIndex={-1} className="outline-none">
         <Hero />
         <TechMarquee />
+        <About />
+        <Services />
+        <Experience />
       </main>
       <ClientEffects />
     </>
