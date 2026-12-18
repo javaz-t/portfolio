@@ -1,5 +1,6 @@
 import { About } from "@/components/about";
 import { ClientEffects } from "@/components/client-effects";
+import { Experience } from "@/components/experience";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
 import { Services } from "@/components/services";
@@ -17,6 +18,7 @@ export default function Home() {
         <TechMarquee />
         <About />
         <Services />
+        <Experience />
       </main>
       <ClientEffects />
     </>
