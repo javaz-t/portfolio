@@ -68,11 +68,13 @@ export function SiteHeader() {
         Skip to content
       </a>
       <nav aria-label="Primary" className="shell flex h-[4.5rem] items-center justify-between gap-6">
-        <a href="#top" className="group flex items-center gap-3" aria-label="Abdul Javaz T — back to top">
-          <span className="grid size-9 place-items-center rounded-[10px] bg-linear-135 from-accent to-flutter font-display text-[15px] font-extrabold tracking-tight text-accent-ink transition-transform duration-300 group-hover:-rotate-6">
+        <a href="#top" className="group flex items-center gap-3">
+          <span aria-hidden="true" className="grid size-9 place-items-center rounded-[10px] bg-linear-135 from-accent to-flutter font-display text-[15px] font-extrabold tracking-tight text-accent-ink transition-transform duration-300 group-hover:-rotate-6">
             AJ
           </span>
-          <span className="font-display text-[17px] font-semibold tracking-tight">Abdul Javaz</span>
+          <span className="font-display text-[17px] font-semibold tracking-tight">
+            Abdul Javaz<span className="sr-only"> — back to top</span>
+          </span>
         </a>
 
         <ul className="hidden items-center gap-1 md:flex">

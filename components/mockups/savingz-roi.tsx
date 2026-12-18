@@ -12,7 +12,7 @@ const projection = [
 function Slider({ label, value, fill }: { label: string; value: string; fill: number }) {
   return (
     <div className="flex flex-col gap-1.5">
-      <span className="flex justify-between text-[10.5px] text-[#64748b]">
+      <span className="flex justify-between text-[10.5px] text-[#536175]">
         {label}
         <b className="font-semibold text-[#0e1726]">{value}</b>
       </span>
@@ -37,10 +37,10 @@ export function SavingzRoi() {
       <div className="grid min-h-[300px] gap-3 bg-[#f7f8fc] p-4 sm:grid-cols-[1fr_1.15fr]">
         <div className="flex flex-col gap-3 rounded-xl border border-[#e6eaf2] bg-white p-3.5">
           <div>
-            <p className="text-[9.5px] font-semibold tracking-[0.08em] text-[#6b7a93] uppercase">ROI calculator</p>
+            <p className="text-[9.5px] font-semibold tracking-[0.08em] text-[#536175] uppercase">ROI calculator</p>
             <p className="text-[14px] font-bold tracking-tight">Plan your investment</p>
           </div>
-          <div className="grid grid-cols-3 gap-1 rounded-lg bg-[#f1f5f9] p-1 text-center text-[10px] font-semibold text-[#64748b]">
+          <div className="grid grid-cols-3 gap-1 rounded-lg bg-[#f1f5f9] p-1 text-center text-[10px] font-semibold text-[#536175]">
             <span className="rounded-md bg-white py-1 text-[#0e1726] shadow-[0_1px_2px_rgb(15_23_42/0.08)]">Villa</span>
             <span className="py-1">Plot</span>
             <span className="py-1">Farmland</span>
@@ -56,7 +56,7 @@ export function SavingzRoi() {
         <div className="flex flex-col gap-2 rounded-xl border border-[#e6eaf2] bg-white p-3.5">
           <div className="flex items-end justify-between">
             <div>
-              <p className="text-[10px] text-[#6b7a93]">Projected value at Y5</p>
+              <p className="text-[10px] text-[#536175]">Projected value at Y5</p>
               <p className="text-[22px] leading-tight font-bold tracking-tight">₹7.1L</p>
             </div>
             <span className="rounded-md bg-[#dcfce7] px-1.5 py-0.5 text-[10px] font-bold text-[#15803d]">+42%</span>
@@ -72,7 +72,7 @@ export function SavingzRoi() {
           </div>
           <div className="flex gap-2">
             {projection.map((bar) => (
-              <span key={bar.year} className="flex-1 text-center text-[9.5px] text-[#94a3b8]">
+              <span key={bar.year} className="flex-1 text-center text-[9.5px] text-[#5b6b80]">
                 {bar.year}
               </span>
             ))}

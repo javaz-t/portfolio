@@ -32,16 +32,16 @@ export function SpacezCalendar() {
           <span className="size-12 shrink-0 rounded-[11px] bg-[linear-gradient(180deg,#bae6fd_0_42%,#4ade80_42%_56%,#22d3ee_56%_100%)]" />
           <span className="min-w-0">
             <span className="block text-[12.5px] font-bold">Pool Villa · 4 BHK</span>
-            <span className="block text-[10.5px] text-[#7c8597]">Sleeps 10 · Private pool</span>
+            <span className="block text-[10.5px] text-[#536175]">Sleeps 10 · Private pool</span>
           </span>
         </div>
 
         <div className="flex items-center justify-between px-0.5">
           <span className="text-[13px] font-bold">August</span>
-          <span className="text-[13px] font-semibold tracking-[6px] text-[#94a3b8]">‹ ›</span>
+          <span className="text-[13px] font-semibold tracking-[6px] text-[#5b6b80]">‹ ›</span>
         </div>
 
-        <div className="grid grid-cols-7 text-center text-[9.5px] font-semibold text-[#94a3b8]">
+        <div className="grid grid-cols-7 text-center text-[9.5px] font-semibold text-[#5b6b80]">
           {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
             <span key={i}>{d}</span>
           ))}
@@ -54,7 +54,7 @@ export function SpacezCalendar() {
                 key={i}
                 className={cn(
                   "relative flex h-[34px] flex-col items-center justify-center text-[11.5px] font-semibold",
-                  cell.state === "booked" && "text-[#cbd5e1] line-through",
+                  cell.state === "booked" && "text-[#64748b] line-through",
                   cell.state === "range" && "bg-[#dbeafe]",
                   (cell.state === "start" || cell.state === "end") &&
                     "rounded-[10px] bg-[#0b2a5b] text-white before:absolute before:inset-y-0 before:-z-10 before:bg-[#dbeafe]",
@@ -67,12 +67,12 @@ export function SpacezCalendar() {
                   className={cn(
                     "text-[7.5px] font-semibold tracking-tight no-underline",
                     cell.state === "booked"
-                      ? "text-[#cbd5e1]"
+                      ? "text-[#64748b]"
                       : cell.state === "start" || cell.state === "end"
                         ? "text-[#bfdbfe]"
                         : cell.peak
-                          ? "text-[#ea580c]"
-                          : "text-[#16a34a]",
+                          ? "text-[#c2410c]"
+                          : "text-[#15803d]",
                   )}
                 >
                   {cell.state === "booked" ? "—" : cell.price}
@@ -84,7 +84,7 @@ export function SpacezCalendar() {
           )}
         </div>
 
-        <div className="flex items-center gap-3 px-0.5 text-[9.5px] text-[#7c8597]">
+        <div className="flex items-center gap-3 px-0.5 text-[9.5px] text-[#536175]">
           <span className="flex items-center gap-1">
             <span className="size-1.5 rounded-full bg-[#ea580c]" /> Long-weekend pricing
           </span>
@@ -95,7 +95,7 @@ export function SpacezCalendar() {
 
         <div className="mt-auto flex items-center justify-between gap-2 rounded-2xl bg-white py-2.5 pr-2.5 pl-3.5 shadow-[0_10px_30px_-12px_rgb(15_23_42/0.2)]">
           <span>
-            <span className="block text-[10px] whitespace-nowrap text-[#7c8597]">13–15 Aug · 2 nights</span>
+            <span className="block text-[10px] whitespace-nowrap text-[#536175]">13–15 Aug · 2 nights</span>
             <span className="block text-[16px] font-bold tracking-tight">₹25,400</span>
           </span>
           <span className="rounded-[11px] bg-[#072654] px-2.5 py-2.5 text-[10.5px] font-semibold whitespace-nowrap text-white">

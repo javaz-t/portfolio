@@ -43,7 +43,7 @@ export function InfraPulseCheckIn({ className }: { className?: string }) {
         </div>
 
         <div>
-          <p className="text-[10.5px] font-medium text-[#64748b]">Site 07 · Tower B · Day shift</p>
+          <p className="text-[10.5px] font-medium text-[#536175]">Site 07 · Tower B · Day shift</p>
           <p className="text-[17px] font-bold tracking-tight">Mark attendance</p>
         </div>
 
@@ -76,7 +76,7 @@ export function InfraPulseCheckIn({ className }: { className?: string }) {
           <Check>Inside site geofence · 18 m</Check>
         </ul>
 
-        <div className="mt-auto rounded-[14px] bg-linear-to-b from-[#1e88e5] to-flutter py-3 text-center text-[13px] font-semibold text-white shadow-[0_10px_24px_-10px_rgb(21_101_192/0.8)]">
+        <div className="mt-auto rounded-[14px] bg-linear-to-b from-[#1976d2] to-[#0d47a1] py-3 text-center text-[13px] font-semibold text-white shadow-[0_10px_24px_-10px_rgb(21_101_192/0.8)]">
           Check in · 08:52 AM
         </div>
       </div>

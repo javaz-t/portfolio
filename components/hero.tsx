@@ -28,7 +28,7 @@ export function Hero() {
           </p>
 
           <p
-            className="mt-7 animate-rise font-display text-xl font-medium text-muted md:text-2xl"
+            className="mt-7 animate-lift font-display text-xl font-medium text-muted md:text-2xl"
             style={animationDelay(70)}
           >
             Hi, I’m <span className="font-bold text-fg">Abdul Javaz T</span> — Flutter Developer in Bengaluru.
@@ -36,14 +36,14 @@ export function Hero() {
 
           <h1
             id="hero-title"
-            className="mt-4 animate-rise font-display text-[2.6rem] leading-[1.03] font-extrabold tracking-[-0.035em] sm:text-6xl lg:text-[4.5rem]"
+            className="mt-4 animate-lift font-display text-[2.6rem] leading-[1.03] font-extrabold tracking-[-0.035em] sm:text-6xl lg:text-[4.5rem]"
             style={animationDelay(120)}
           >
             I build Flutter apps that keep working <span className="text-gradient">when the network doesn’t.</span>
           </h1>
 
           <p
-            className="mt-7 max-w-[54ch] animate-rise text-lg leading-relaxed text-muted md:text-xl"
+            className="mt-7 max-w-[54ch] animate-lift text-lg leading-relaxed text-muted md:text-xl"
             style={animationDelay(200)}
           >
             2.5+ years shipping production apps for Android, iOS and Flutter Web — from an enterprise construction

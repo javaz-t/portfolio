@@ -62,7 +62,7 @@ export function BrowserFrame({
           <span className="size-[9px] rounded-full bg-[#febc2e]" />
           <span className="size-[9px] rounded-full bg-[#28c840]" />
         </span>
-        <span className="mx-auto flex max-w-[260px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-[7px] bg-white px-2.5 py-1 text-[10.5px] text-[#5b6b85]">
+        <span className="mx-auto flex max-w-[260px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-[7px] bg-white px-2.5 py-1 text-[10.5px] text-[#4f5f78]">
           <Icon name="lock" className="size-3 shrink-0" />
           <span className="truncate">{url}</span>
         </span>
@@ -110,7 +110,7 @@ export function ConceptLabel({ className }: { className?: string }) {
   return (
     <figcaption
       className={cn(
-        "absolute bottom-4 left-5 z-10 font-mono text-[10.5px] tracking-[0.14em] text-faint/80 uppercase",
+        "absolute bottom-4 left-5 z-10 font-mono text-[10.5px] tracking-[0.14em] text-faint uppercase",
         className,
       )}
     >
