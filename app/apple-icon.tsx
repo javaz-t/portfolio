@@ -1,9 +1,11 @@
 import { ImageResponse } from "next/og";
+import { loadOgFonts } from "@/lib/og-fonts";
 
 export const size = { width: 180, height: 180 };
 export const contentType = "image/png";
 
-export default function AppleIcon() {
+export default async function AppleIcon() {
+  const fonts = await loadOgFonts();
   return new ImageResponse(
     (
       <div
@@ -15,7 +17,8 @@ export default function AppleIcon() {
           justifyContent: "center",
           backgroundImage: "linear-gradient(135deg, #4fc3f7, #1565c0)",
           color: "#04121f",
-          fontSize: 78,
+          fontSize: 80,
+          fontFamily: "Bricolage",
           fontWeight: 800,
           letterSpacing: -3,
         }}
@@ -23,6 +26,6 @@ export default function AppleIcon() {
         AJ
       </div>
     ),
-    size,
+    { ...size, fonts },
   );
 }
