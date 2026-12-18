@@ -28,12 +28,12 @@ const visuals: Record<ProjectId, { glow: string; content: ReactNode }> = {
     content: (
       <>
         <SpacezCalendar />
-        <FloatCard icon="download" title="10K+ downloads" sub="4.5★ on Play Store" className="top-[14%] left-[5%] max-sm:hidden" />
+        <FloatCard icon="download" title="10K+ downloads" sub="4.5★ on Play Store" className="top-[63%] left-[3%] max-sm:hidden" />
         <FloatCard
           icon="shield"
           title="₹10L+ every month"
           sub="Razorpay checkout"
-          className="right-[5%] bottom-[16%] max-sm:hidden"
+          className="top-[15%] right-[3%] max-sm:hidden"
           style={{ animationDelay: "-3s" }}
         />
       </>
@@ -57,7 +57,7 @@ const visuals: Record<ProjectId, { glow: string; content: ReactNode }> = {
 
 export function Projects() {
   return (
-    <section id="work" aria-labelledby="work-title" className="py-24 md:py-32">
+    <section id="work" aria-labelledby="work-title" className="pt-24 md:pt-36">
       <div className="shell">
         <SectionHeading
           id="work-title"

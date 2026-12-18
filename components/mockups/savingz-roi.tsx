@@ -40,6 +40,11 @@ export function SavingzRoi() {
             <p className="text-[9.5px] font-semibold tracking-[0.08em] text-[#6b7a93] uppercase">ROI calculator</p>
             <p className="text-[14px] font-bold tracking-tight">Plan your investment</p>
           </div>
+          <div className="grid grid-cols-3 gap-1 rounded-lg bg-[#f1f5f9] p-1 text-center text-[10px] font-semibold text-[#64748b]">
+            <span className="rounded-md bg-white py-1 text-[#0e1726] shadow-[0_1px_2px_rgb(15_23_42/0.08)]">Villa</span>
+            <span className="py-1">Plot</span>
+            <span className="py-1">Farmland</span>
+          </div>
           <Slider label="Investment" value="₹5,00,000" fill={45} />
           <Slider label="Holding period" value="5 years" fill={62} />
           <div className="mt-auto flex items-center gap-2 rounded-lg bg-[#dcfce7] px-2.5 py-2 text-[10.5px] font-semibold text-[#15803d]">

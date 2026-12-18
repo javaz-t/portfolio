@@ -95,10 +95,10 @@ export function SpacezCalendar() {
 
         <div className="mt-auto flex items-center justify-between gap-2 rounded-2xl bg-white py-2.5 pr-2.5 pl-3.5 shadow-[0_10px_30px_-12px_rgb(15_23_42/0.2)]">
           <span>
-            <span className="block text-[10px] text-[#7c8597]">13 – 15 Aug · 2 nights</span>
+            <span className="block text-[10px] whitespace-nowrap text-[#7c8597]">13–15 Aug · 2 nights</span>
             <span className="block text-[16px] font-bold tracking-tight">₹25,400</span>
           </span>
-          <span className="rounded-[11px] bg-[#072654] px-3 py-2.5 text-[11px] font-semibold whitespace-nowrap text-white">
+          <span className="rounded-[11px] bg-[#072654] px-2.5 py-2.5 text-[10.5px] font-semibold whitespace-nowrap text-white">
             Pay with Razorpay
           </span>
         </div>
