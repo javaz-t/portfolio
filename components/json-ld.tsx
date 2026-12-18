@@ -1,4 +1,4 @@
-import portrait from "@/assets/portrait.jpg";
+import portrait from "@/assets/abdul-javaz-t-flutter-developer.jpg";
 import { contact, site } from "@/lib/site";
 import { skillGroups } from "@/lib/content";
 
@@ -8,6 +8,8 @@ import { skillGroups } from "@/lib/content";
  */
 export function JsonLd() {
   const personId = `${site.url}/#person`;
+  const portraitId = `${site.url}/#portrait`;
+  const portraitUrl = `${site.url}${portrait.src}`;
   const knowsAbout = Array.from(new Set(skillGroups.flatMap((group) => group.core)));
 
   const data = {
@@ -30,6 +32,20 @@ export function JsonLd() {
         dateModified: site.lastUpdated,
         isPartOf: { "@id": `${site.url}/#website` },
         mainEntity: { "@id": personId },
+        primaryImageOfPage: { "@id": portraitId },
+        thumbnailUrl: `${site.url}/opengraph-image`,
+      },
+      {
+        "@type": "ImageObject",
+        "@id": portraitId,
+        url: portraitUrl,
+        contentUrl: portraitUrl,
+        width: portrait.width,
+        height: portrait.height,
+        caption: `${site.name}, ${site.role} in Bengaluru`,
+        creditText: site.name,
+        creator: { "@id": personId },
+        copyrightNotice: `© ${site.name}`,
       },
       {
         "@type": "Person",
@@ -37,12 +53,7 @@ export function JsonLd() {
         name: site.name,
         alternateName: site.shortName,
         jobTitle: site.role,
-        image: {
-          "@type": "ImageObject",
-          url: `${site.url}${portrait.src}`,
-          width: portrait.width,
-          height: portrait.height,
-        },
+        image: { "@id": portraitId },
         description: site.description,
         url: site.url,
         email: `mailto:${contact.email}`,

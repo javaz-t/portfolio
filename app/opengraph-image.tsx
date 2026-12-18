@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { loadOgFonts, ogPortrait } from "@/lib/og-assets";
 import { site } from "@/lib/site";
 
-export const alt = `${site.name} — Flutter Developer in Bengaluru`;
+export const alt = `${site.name}, Flutter Developer in Bengaluru: photo with highlights (2.5+ years, 2,000+ ERP users, 10K+ downloads)`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
