@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { loadOgFonts } from "@/lib/og-fonts";
+import { loadOgFonts, ogPortrait } from "@/lib/og-assets";
 import { site } from "@/lib/site";
 
 export const alt = `${site.name} — Flutter Developer in Bengaluru`;
@@ -71,16 +71,25 @@ export default async function OpengraphImage() {
           </div>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 96, fontFamily: "Bricolage", fontWeight: 800, letterSpacing: -3, lineHeight: 1 }}>
-            {site.name}
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 40 }}>
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <div style={{ fontSize: 92, fontFamily: "Bricolage", fontWeight: 800, letterSpacing: -3, lineHeight: 1 }}>
+              {site.name}
+            </div>
+            <div style={{ fontSize: 38, marginTop: 22, color: "#4fc3f7", fontWeight: 600 }}>
+              Flutter Developer · Bengaluru, India
+            </div>
+            <div style={{ fontSize: 25, marginTop: 14, color: "#9aa8bf" }}>
+              Clean Architecture · BLoC · Firebase · Offline-first
+            </div>
           </div>
-          <div style={{ fontSize: 42, marginTop: 22, color: "#4fc3f7", fontWeight: 600 }}>
-            Flutter Developer · Bengaluru, India
-          </div>
-          <div style={{ fontSize: 28, marginTop: 16, color: "#9aa8bf" }}>
-            Clean Architecture · BLoC · Firebase · Offline-first · On-device ML
-          </div>
+          <img
+            src={ogPortrait}
+            alt=""
+            width={220}
+            height={220}
+            style={{ borderRadius: 999, border: "6px solid rgba(79,195,247,0.55)", objectFit: "cover" }}
+          />
         </div>
 
         <div style={{ display: "flex", gap: 16 }}>
