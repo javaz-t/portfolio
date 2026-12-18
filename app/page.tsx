@@ -2,6 +2,7 @@ import { About } from "@/components/about";
 import { ClientEffects } from "@/components/client-effects";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
+import { Services } from "@/components/services";
 import { SiteHeader } from "@/components/site-header";
 import { TechMarquee } from "@/components/tech-marquee";
 
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <TechMarquee />
         <About />
+        <Services />
       </main>
       <ClientEffects />
     </>
