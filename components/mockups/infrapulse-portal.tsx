@@ -7,7 +7,7 @@ const kpis = [
 ];
 
 const requests = [
-  { mark: "F", tone: "bg-[#fef3c7] text-[#b45309]", title: "Fuel request", meta: "Site 04 · 120 L diesel · JCB-07" },
+  { mark: "F", tone: "bg-[#fef3c7] text-[#92400e]", title: "Fuel request", meta: "Site 04 · 120 L diesel · JCB-07" },
   { mark: "M", tone: "bg-[#e0f2fe] text-[#0369a1]", title: "Material indent", meta: "Site 11 · 40 bags cement" },
   { mark: "W", tone: "bg-[#ede9fe] text-[#6d28d9]", title: "Weighbridge slip", meta: "Site 02 · 18.4 t aggregate", done: true },
   { mark: "S", tone: "bg-[#dcfce7] text-[#15803d]", title: "Salary advance", meta: "Site 07 · Crew lead" },
@@ -31,7 +31,7 @@ export function InfraPulsePortal() {
         <div className="flex min-w-0 flex-col gap-3 p-4">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-[9.5px] font-semibold tracking-[0.08em] text-[#6b7a93] uppercase">Approvals</p>
+              <p className="text-[9.5px] font-semibold tracking-[0.08em] text-[#536175] uppercase">Approvals</p>
               <p className="text-[15px] font-bold tracking-tight">Pending requests</p>
             </div>
             <span className="rounded-full bg-[#e0f2fe] px-2.5 py-1 text-[10px] font-semibold text-[#0369a1]">
@@ -42,7 +42,7 @@ export function InfraPulsePortal() {
           <div className="grid grid-cols-3 gap-2">
             {kpis.map((kpi) => (
               <div key={kpi.label} className="rounded-[10px] border border-[#e3e9f2] bg-white px-2.5 py-2">
-                <p className="truncate text-[9.5px] text-[#6b7a93]">{kpi.label}</p>
+                <p className="truncate text-[9.5px] text-[#536175]">{kpi.label}</p>
                 <p className="text-[15px] font-bold tracking-tight">{kpi.value}</p>
               </div>
             ))}
@@ -59,7 +59,7 @@ export function InfraPulsePortal() {
                 </span>
                 <span className="min-w-0">
                   <span className="block text-[12px] font-semibold">{req.title}</span>
-                  <span className="block truncate text-[10.5px] text-[#6b7a93]">{req.meta}</span>
+                  <span className="block truncate text-[10.5px] text-[#536175]">{req.meta}</span>
                 </span>
                 {req.done ? (
                   <span className="rounded-md bg-[#dcfce7] px-2 py-1 text-[10px] font-semibold text-[#15803d]">
@@ -67,7 +67,7 @@ export function InfraPulsePortal() {
                   </span>
                 ) : (
                   <span className="flex gap-1.5">
-                    <span className="rounded-md bg-[#1e88e5] px-2 py-1 text-[10px] font-semibold text-white">Approve</span>
+                    <span className="rounded-md bg-[#1565c0] px-2 py-1 text-[10px] font-semibold text-white">Approve</span>
                     <span className="rounded-md border border-[#e3e9f2] px-2 py-1 text-[10px] font-semibold text-[#475569] @max-[360px]:hidden">
                       Reject
                     </span>

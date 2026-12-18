@@ -62,7 +62,7 @@ export function BrowserFrame({
           <span className="size-[9px] rounded-full bg-[#febc2e]" />
           <span className="size-[9px] rounded-full bg-[#28c840]" />
         </span>
-        <span className="mx-auto flex max-w-[260px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-[7px] bg-white px-2.5 py-1 text-[10.5px] text-[#5b6b85]">
+        <span className="mx-auto flex max-w-[260px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-[7px] bg-white px-2.5 py-1 text-[10.5px] text-[#4f5f78]">
           <Icon name="lock" className="size-3 shrink-0" />
           <span className="truncate">{url}</span>
         </span>
@@ -89,7 +89,7 @@ export function FloatCard({
   return (
     <div
       className={cn(
-        "absolute z-20 flex animate-bob items-center gap-3 rounded-2xl border border-line-strong bg-ink-800/85 px-3.5 py-2.5 text-[13px] font-semibold whitespace-nowrap text-fg shadow-float backdrop-blur-md",
+        "absolute z-20 flex animate-bob items-center gap-3 rounded-2xl border border-line-strong bg-ink-800/95 px-3.5 py-2.5 text-[13px] font-semibold whitespace-nowrap text-fg shadow-float",
         className,
       )}
       style={style}
@@ -110,7 +110,7 @@ export function ConceptLabel({ className }: { className?: string }) {
   return (
     <figcaption
       className={cn(
-        "absolute bottom-4 left-5 z-10 font-mono text-[10.5px] tracking-[0.14em] text-faint/80 uppercase",
+        "absolute bottom-4 left-5 z-10 font-mono text-[10.5px] tracking-[0.14em] text-faint uppercase",
         className,
       )}
     >

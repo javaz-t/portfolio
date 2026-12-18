@@ -16,6 +16,13 @@ const sans = Inter({
   display: "swap",
 });
 
+if (process.env.NODE_ENV === "production" && site.url.includes("localhost")) {
+  console.warn(
+    "[portfolio] NEXT_PUBLIC_SITE_URL is not set: canonical URLs, Open Graph images and the sitemap " +
+      "will point to localhost. Set it to the production domain (Vercel sets this automatically).",
+  );
+}
+
 const mono = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-jetbrains",

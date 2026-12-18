@@ -32,6 +32,7 @@
   --shadow-glow: 0 10px 30px -10px rgb(79 195 247 / 0.6);
 
   --animate-rise: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-lift: lift 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
   --animate-bob: bob 6s ease-in-out infinite;
   --animate-orbit: orbit 80s linear infinite;
   --animate-marquee: marquee 48s linear infinite;
@@ -46,6 +47,15 @@
     }
     to {
       opacity: 1;
+      transform: none;
+    }
+  }
+  /* Transform-only entrance: keeps hero text paintable for a fast LCP. */
+  @keyframes lift {
+    from {
+      transform: translate3d(0, 18px, 0);
+    }
+    to {
       transform: none;
     }
   }
@@ -307,10 +317,28 @@ html[data-motion] [data-revealed="animate"] .bar-grow {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
   .scroll-progress {
     display: none;
+  }
+}
+
+/* Printing / "Save as PDF": show every section regardless of scroll state. */
+@media print {
+  html[data-motion] [data-reveal] {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+  header,
+  .scroll-progress {
+    display: none !important;
   }
 }
