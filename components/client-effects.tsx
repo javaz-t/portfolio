@@ -15,9 +15,8 @@ export function ClientEffects() {
     const targets = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]"));
 
     // Anything already on screen is shown immediately so nothing flickers on load.
-    const threshold = window.innerHeight * 0.92;
     for (const el of targets) {
-      if (el.getBoundingClientRect().top < threshold) el.dataset.revealed = "instant";
+      if (el.getBoundingClientRect().top < window.innerHeight) el.dataset.revealed = "instant";
     }
     root.dataset.motion = "on";
 

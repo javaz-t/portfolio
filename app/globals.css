@@ -317,10 +317,28 @@ html[data-motion] [data-revealed="animate"] .bar-grow {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
   .scroll-progress {
     display: none;
+  }
+}
+
+/* Printing / "Save as PDF": show every section regardless of scroll state. */
+@media print {
+  html[data-motion] [data-reveal] {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+  header,
+  .scroll-progress {
+    display: none !important;
   }
 }

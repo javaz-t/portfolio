@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abdul Javaz T — Portfolio
 
-## Getting Started
+Personal portfolio for **Abdul Javaz T**, Flutter Developer in Bengaluru.
+A single, fully static page built with **Next.js 16 (App Router)**, **TypeScript** and **Tailwind CSS v4**.
 
-First, run the development server:
+## Highlights
+
+- **Fast:** every route is prerendered at build time. Only three tiny client components ship (header, motion effects, copy-email button), fonts are self-hosted via `next/font`, and there are no image requests: the app mockups are drawn in CSS.
+- **SEO-ready:** title template, meta description, canonical URL, Open Graph and Twitter cards, build-time social image, JSON-LD (`WebSite`, `ProfilePage`, `Person`), `sitemap.xml`, `robots.txt` and web manifest.
+- **Accessible:** semantic landmarks and headings, skip link, keyboard-friendly mobile menu, WCAG AA contrast, and `prefers-reduced-motion` support. Content stays visible with JavaScript disabled.
+- **Motion:** staggered hero entrance, scroll reveals, a pointer-following glow on cards, a scroll-progress bar driven by CSS scroll timelines, an animated face-scan mockup and a tech marquee.
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm start        # serve the production build
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All copy lives in one typed file, so updating the portfolio never means touching layout code:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| What                                                         | Where              |
+| ------------------------------------------------------------ | ------------------ |
+| Experience, projects, skills, education, stats, nav          | `lib/content.ts`   |
+| Name, SEO title/description, keywords, contact links, résumé | `lib/site.ts`      |
+| Résumé PDF                                                   | `public/Abdul_Javaz_T_Resume.pdf` |
 
-## Learn More
+Wrap a phrase in `**double asterisks**` inside `lib/content.ts` to emphasise it.
+When content changes, bump `site.lastUpdated` so the sitemap and structured data stay fresh.
 
-To learn more about Next.js, take a look at the following resources:
+## Project structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+app/
+  layout.tsx            fonts, global metadata, viewport
+  page.tsx              page composition + JSON-LD
+  globals.css           Tailwind v4 theme tokens, motion system
+  opengraph-image.tsx   build-time social card (also used for Twitter)
+  sitemap.ts, robots.ts, manifest.ts, icon.svg, apple-icon.tsx, not-found.tsx
+components/
+  hero, about, services, experience, projects, skills, education, contact …
+  mockups/              CSS-drawn app illustrations (InfraPulse, Spacez, Savingz)
+  client-effects.tsx    scroll reveal + card spotlight (single client island)
+lib/
+  content.ts, site.ts, utils.ts, og-fonts.ts
+assets/og/              OFL fonts used only for generating social images
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploying
 
-## Deploy on Vercel
+Deploy on **Vercel** by importing the GitHub repository. No configuration is needed, and the production
+URL is detected automatically for canonical links, Open Graph tags and the sitemap.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+On any other host, or with a custom domain, set the site URL:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
+```
+
+After the first deploy, submit `https://your-domain.com/sitemap.xml` in Google Search Console.

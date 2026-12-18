@@ -89,7 +89,7 @@ export function FloatCard({
   return (
     <div
       className={cn(
-        "absolute z-20 flex animate-bob items-center gap-3 rounded-2xl border border-line-strong bg-ink-800/85 px-3.5 py-2.5 text-[13px] font-semibold whitespace-nowrap text-fg shadow-float backdrop-blur-md",
+        "absolute z-20 flex animate-bob items-center gap-3 rounded-2xl border border-line-strong bg-ink-800/95 px-3.5 py-2.5 text-[13px] font-semibold whitespace-nowrap text-fg shadow-float",
         className,
       )}
       style={style}
