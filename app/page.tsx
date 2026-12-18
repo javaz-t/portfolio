@@ -1,5 +1,6 @@
 import { About } from "@/components/about";
 import { ClientEffects } from "@/components/client-effects";
+import { Contact } from "@/components/contact";
 import { Education } from "@/components/education";
 import { Experience } from "@/components/experience";
 import { Hero } from "@/components/hero";
@@ -25,6 +26,7 @@ export default function Home() {
         <Projects />
         <Skills />
         <Education />
+        <Contact />
       </main>
       <ClientEffects />
     </>
